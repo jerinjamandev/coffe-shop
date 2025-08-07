@@ -10,7 +10,7 @@ const Login = () => {
      const navigate=useNavigate()
 
      const onSubmit=(data)=>{
-      console.log(data);
+      // console.log(data);
 
       signInWithEmailAndPassword(auth, data.email, data.password)
       .then(result=>{console.log(result.user);
