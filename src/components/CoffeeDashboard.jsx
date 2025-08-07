@@ -13,7 +13,7 @@ const CoffeeDashboard = () => {
   const [coffes, setcoffes] = useState([])
 
   useEffect(() => {
-    axios.get('http://localhost:3000/coffe')
+    axios.get('https://coffe-server-alpha.vercel.app/coffe')
       .then(data => {
         console.log(data.data);
         setcoffes(data.data)
@@ -27,7 +27,7 @@ const CoffeeDashboard = () => {
   }, [])
 
   const handledelet = (id) => {
-    axios.delete(`http://localhost:3000/coffe/${id}`)
+    axios.delete(`https://coffe-server-alpha.vercel.app/coffe/${id}`)
       .then(data => {
         console.log(data.data);
         setcoffes(pre => pre.filter(item => item._id !== id));

@@ -13,7 +13,7 @@ const AddCoffe = () => {
   } = useForm();
 
   const onSubmit = (data) => {
-    axios.post('http://localhost:3000/coffe',data)
+    axios.post('https://coffe-server-alpha.vercel.app/coffe',data)
     .then(data=>{console.log(data.data);
         reset()
     })
